@@ -1,8 +1,9 @@
 # TODO
 
-Bug Fix
+## Bug Fix
 - [ ] CommonOpenFileDialog cause Windows Form to shrink(in dpi 150%)
 
+## New Features
 - [ ] 주소창에 입력 후 엔터누르면 리스트 띄우기
 - [ ] Drag&Drop으로 폴더 열기
 - [ ] how to use 만들기
