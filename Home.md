@@ -1,6 +1,6 @@
 # TODO
 
-## Bug Fix
+## Known Issue
 - [ ] CommonOpenFileDialog cause Windows Form to shrink(in dpi 150%)
 
 ## New Features
