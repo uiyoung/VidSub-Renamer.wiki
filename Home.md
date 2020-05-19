@@ -1,5 +1,6 @@
 ## Known Issue
 - [ ] CommonOpenFileDialog cause Windows Form to shrink(in dpi 150%)
+https://stackoverflow.com/questions/42975285/commonopenfiledialog-cause-windows-form-to-shrink
 
 ## TODO
 - [ ] Preview창에서 cancel 선택시 목록 새로고침하지 않고 그대로 두기 
