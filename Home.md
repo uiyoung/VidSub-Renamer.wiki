@@ -7,7 +7,8 @@ https://stackoverflow.com/questions/42975285/commonopenfiledialog-cause-windows-
 - [x] 주소창에 주소 입력 후 엔터눌러 폴더 열기
 - [ ] Drag&Drop으로 폴더 열기
 - [ ] how to use 만들기
-- [ ] preference
+- [ ] Release Page 만들기
+- [ ] preference form
    - [ ] 언어 설정(한국어, 영어, 일본어)
    - [ ] 다크 모드
    - [ ] 작업완료 후 해당 폴더 열기  
